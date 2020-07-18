@@ -1,4 +1,4 @@
-Áo bóng đá hiện nay được may từ rất nhiều chất liệu khác nhau, việc nắm bắt được các chất liệu vải may áo bóng đá mang lại rất nhiều lợi ích. Vậy nên đừng bỏ qua những thông tin được chia sẻ ở đây bạn nhé!
+Áo bóng đá hiện nay được may từ rất nhiều chất liệu khác nhau, việc nắm bắt được [các chất liệu vải may áo bóng đá](https://github.com/Dongphucmientrung/aobongda/wiki/T%C3%ACm-Hi%E1%BB%83u-C%C3%A1c-Ch%E1%BA%A5t-Li%E1%BB%87u-V%E1%BA%A3i-May-%C3%81o-B%C3%B3ng-%C4%90%C3%A1) mang lại rất nhiều lợi ích. Vậy nên đừng bỏ qua những thông tin được chia sẻ ở đây bạn nhé!
 
 ## Tạo Sao Cần Biết Về Chất Liệu Vải Áo Bóng Đá?
 Muốn mua được những bộ quần áo bóng đá đẹp, rẻ và đúng với nhu cầu của mình, bạn cần phải biết về những chất liệu vải thường được dùng để may áo bóng đá. 
